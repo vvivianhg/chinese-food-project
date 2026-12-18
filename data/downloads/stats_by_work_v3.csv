@@ -1,0 +1,24 @@
+﻿work_id,title,author,dynasty,dynasty_uncertain,genre_group,corpus_status,han_chars,food_item_refs,food_items_per_10k,food_items_conservative,food_items_per_10k_conservative,distinct_food_items,eating_word_refs,eating_words_per_10k,medicinal_refs,medicinal_per_10k,excluded_for_review
+tang_chajing,茶經,陸羽,Tang,no,culinary_dietary,original,7063,275,389.35,133,188.31,59,60,84.95,5,7.08,40
+tang_dufu,杜甫詩集,杜甫,Tang,no,poetry,original,117079,911,77.81,458,39.12,112,275,23.49,8,0.68,376
+tang_baijuyi,白居易詩集,白居易,Tang,no,poetry,new,216465,1836,84.82,1138,52.57,121,641,29.61,11,0.51,735
+tang_lingbiao,嶺表錄異,劉恂,Tang,yes,regional_record,new,9216,366,397.14,185,200.74,97,63,68.36,1,1.09,64
+song_dongjing,東京夢華錄,孟元老,Song,no,urban_memoir,original,27445,804,292.95,513,186.92,140,97,35.34,3,1.09,163
+song_shanjia,山家清供,林洪,Song,no,culinary_dietary,original,11089,766,690.77,495,446.39,143,91,82.06,19,17.13,177
+song_chenfu_nongshu,陳旉農書,陳旉,Song,no,agricultural,new,12804,106,82.79,31,24.21,34,36,28.12,0,0.0,42
+song_lingwai,嶺外代答,周去非,Song,no,regional_record,new,50767,713,140.45,286,56.34,116,181,35.65,4,0.79,286
+song_mengliang,夢粱錄,吳自牧,Song,no,urban_memoir,new,92947,2108,226.8,1211,130.29,213,288,30.99,17,1.83,546
+song_sushi,蘇軾詩集,蘇軾,Song,no,poetry,new,213811,2347,109.77,1314,61.46,158,540,25.26,38,1.78,847
+yuan_nongsang,農桑輯要,大司農司 (官修),Yuan,no,agricultural,original,61520,1345,218.63,671,109.07,145,272,44.21,36,5.85,306
+yuan_yinshan,飲膳正要,忽思慧,Yuan,no,culinary_dietary,original,27573,2354,853.73,1485,538.57,215,575,208.54,94,34.09,347
+yuan_daoyi,島夷誌略,汪大淵,Yuan,no,regional_record,new,16866,424,251.39,214,126.88,73,65,38.54,0,0.0,45
+yuan_wangzhen,王禎農書,王禎,Yuan,no,agricultural,new,115065,2498,217.09,1214,105.51,177,420,36.5,8,0.7,606
+ming_jinping,金瓶梅詞話,蘭陵笑笑生 (pseudonym),Ming,no,fiction,original,717818,6734,93.81,3749,52.23,221,901,12.55,8,0.11,2065
+ming_zunsheng,遵生八箋,高濂,Ming,no,health_lifestyle,original,277549,5949,214.34,3626,130.64,316,1489,53.65,746,26.88,1949
+ming_tiangong,天工開物,宋應星,Ming,no,agricultural,new,48274,838,173.59,420,87.0,126,59,12.22,3,0.62,237
+ming_yiya,易牙遺意,韓奕 (attributed),Ming,yes,culinary_dietary,new,10185,1014,995.58,638,626.41,150,16,15.71,79,77.57,231
+qing_honglou,紅樓夢,曹雪芹; 後四十回 attributed to 高鶚 (ed. 程偉元),Qing,no,fiction,original,732530,2896,39.53,1376,18.78,185,412,5.62,48,0.66,935
+qing_suiyuan,隨園食單,袁枚,Qing,no,culinary_dietary,original,22913,2507,1094.14,1550,676.47,213,177,77.25,6,2.62,368
+qing_guangdong,廣東新語,屈大均,Qing,no,regional_record,new,280975,4770,169.77,2334,83.07,261,736,26.19,45,1.6,1415
+qing_taoan,陶庵夢憶,張岱,Qing,yes,urban_memoir,new,35274,462,130.97,230,65.2,104,90,25.51,0,0.0,156
+qing_yanjing,燕京歲時記,富察敦崇 (字禮臣),Qing,no,urban_memoir,new,18273,340,186.07,236,129.15,102,64,35.02,2,1.09,85
