@@ -1,0 +1,529 @@
+﻿term,gloss_en,gloss_short,gloss_source,category,term_type
+酒,wine (esp. rice wine),wine,CC-CEDICT,beverage,food_item
+食,food; to eat,food,AI-assisted,meal_general,eating_word
+茶,tea,tea,CC-CEDICT,beverage,food_item
+魚,fish,fish,CC-CEDICT,aquatic,food_item
+飲,to drink; a drink,to drink,AI-assisted,meal_general,eating_word
+飯,cooked rice,cooked rice,CC-CEDICT,prepared_food,food_item
+肉,meat,meat,CC-CEDICT,meat_poultry_egg,food_item
+鹽,salt,salt,CC-CEDICT,seasoning_condiment,food_item
+雞,chicken,chicken,AI-assisted,meat_poultry_egg,food_item
+菜,vegetable; greens,vegetable,CC-CEDICT,vegetable_fungus,food_item
+米,rice (husked grain),rice,AI-assisted,grain_legume,food_item
+羊,sheep; goat,sheep,CC-CEDICT,meat_poultry_egg,food_item
+穀,grain,grain,AI-assisted,grain_legume,food_item
+豆,"beans, pulses","beans, pulses",AI-assisted,grain_legume,food_item
+蜜,honey,honey,CC-CEDICT,seasoning_condiment,food_item
+餅,round flat cake,round flat cake,CC-CEDICT,prepared_food,food_item
+麥,"wheat, barley","wheat, barley",AI-assisted,grain_legume,food_item
+粥,"congee, gruel","congee, gruel",AI-assisted,prepared_food,food_item
+稻,rice (paddy),rice (paddy),AI-assisted,grain_legume,food_item
+宴,banquet,banquet,AI-assisted,meal_general,eating_word
+瓜,melon; gourd; squash,melon,CC-CEDICT,vegetable_fungus,food_item
+糖,sugar,sugar,CC-CEDICT,seasoning_condiment,food_item
+麵,flour,flour,CC-CEDICT,grain_legume,food_item
+筍,bamboo shoot,bamboo shoot,CC-CEDICT,vegetable_fungus,food_item
+羹,thick soup,thick soup,CC-CEDICT,prepared_food,food_item
+豬,hog,hog,CC-CEDICT,meat_poultry_egg,food_item
+醋,vinegar,vinegar,AI-assisted,seasoning_condiment,food_item
+禾,grain plant; cereal crop,grain plant,CC-CEDICT,grain_legume,food_item
+鴨,duck,duck,CC-CEDICT,meat_poultry_egg,food_item
+鵝,goose,goose,CC-CEDICT,meat_poultry_egg,food_item
+鹿,deer,deer,CC-CEDICT,meat_poultry_egg,food_item
+薑,ginger,ginger,CC-CEDICT,seasoning_condiment,food_item
+粟,millet,millet,CC-CEDICT,grain_legume,food_item
+棗,jujube; Chinese date (Zizyphus jujuba),jujube,CC-CEDICT,fruit_nut,food_item
+黍,broomcorn millet,broomcorn millet,CC-CEDICT,grain_legume,food_item
+蔬,vegetables,vegetables,CC-CEDICT,vegetable_fungus,food_item
+蟹,crab,crab,CC-CEDICT,aquatic,food_item
+蝦,shrimp,shrimp,CC-CEDICT,aquatic,food_item
+醬,fermented paste (jiang),fermented paste (jiang),AI-assisted,seasoning_condiment,food_item
+筵,"banquet, feast","banquet, feast",AI-assisted,meal_general,eating_word
+蔥,scallion,scallion,CC-CEDICT,vegetable_fungus,food_item
+梨,pear,pear,CC-CEDICT,fruit_nut,food_item
+橘,mandarin orange (Citrus reticulata); tangerine; (loosely) orange,mandarin orange,CC-CEDICT,fruit_nut,food_item
+糟,"distillers' grains, lees","distillers' grains, lees",AI-assisted,seasoning_condiment,food_item
+兔,rabbit,rabbit,CC-CEDICT,meat_poultry_egg,food_item
+甘草,licorice root,licorice root,CC-CEDICT,medicinal_or_herbal,medicinal
+杏,apricot,apricot,CC-CEDICT,fruit_nut,food_item
+茗,tea (late-picked leaf),tea (late-picked leaf),AI-assisted,beverage,food_item
+漿,fermented drink; thick liquid,fermented drink,AI-assisted,beverage,food_item
+栗,(literary) cold; chilly,(literary) cold,CC-CEDICT,fruit_nut,food_item
+鷄,chicken,chicken,AI-assisted,meat_poultry_egg,food_item
+餐,meal,meal,CC-CEDICT,meal_general,eating_word
+椒,Sichuan pepper; pepper,Sichuan pepper,AI-assisted,seasoning_condiment,food_item
+檳榔,betel palm (Areca catechu); betel nut,betel palm,CC-CEDICT,fruit_nut,food_item
+芋,taro,taro,CC-CEDICT,vegetable_fungus,food_item
+點心,light refreshments,light refreshments,CC-CEDICT,prepared_food,food_item
+螺,"snail, whelk","snail, whelk",AI-assisted,aquatic,food_item
+饌,food,food,CC-CEDICT,meal_general,eating_word
+糕,cake,cake,CC-CEDICT,prepared_food,food_item
+藕,root of lotus,root of lotus,CC-CEDICT,vegetable_fungus,food_item
+韭,Chinese chives,Chinese chives,AI-assisted,vegetable_fungus,food_item
+葱,scallion,scallion,CC-CEDICT,vegetable_fungus,food_item
+荔枝,litchi or lychee fruit (Litchi chinensis Sonn.),lychee,CC-CEDICT,fruit_nut,food_item
+蒜,garlic,garlic,CC-CEDICT,vegetable_fungus,food_item
+芥,mustard,mustard,CC-CEDICT,vegetable_fungus,food_item
+羊肉,mutton,mutton,CC-CEDICT,meat_poultry_egg,food_item
+脯,dried meat,dried meat,CC-CEDICT,prepared_food,food_item
+茯苓,"fuling (Poria fungus, medicinal)",fuling,AI-assisted,medicinal_or_herbal,medicinal
+粱,fine millet (liang),fine millet (liang),AI-assisted,grain_legume,food_item
+茄,eggplant,eggplant,CC-CEDICT,vegetable_fungus,food_item
+菱,water caltrop (Trapa species),water caltrop,CC-CEDICT,vegetable_fungus,food_item
+蚌,mussel,mussel,CC-CEDICT,aquatic,food_item
+荔支,lychee,lychee,AI-assisted,fruit_nut,food_item
+生薑,fresh ginger,fresh ginger,CC-CEDICT,seasoning_condiment,food_item
+鯉,carp,carp,CC-CEDICT,aquatic,food_item
+茴香,fennel (Foeniculum vulgare),fennel,CC-CEDICT,seasoning_condiment,food_item
+果子,fruit,fruit,CC-CEDICT,prepared_food,food_item
+地黃,"Chinese foxglove (Rehmannia glutinosa), its rhizome used in TCM",Chinese foxglove,CC-CEDICT,medicinal_or_herbal,medicinal
+蛤,clam,clam,CC-CEDICT,aquatic,food_item
+枸杞,wolfberry (Lycium chinense),wolfberry,CC-CEDICT,medicinal_or_herbal,medicinal
+五穀,the five grains,the five grains,AI-assisted,grain_legume,food_item
+柑,large tangerine,large tangerine,CC-CEDICT,fruit_nut,food_item
+蘿蔔,"radish (Raphanus sativus), esp. daikon",radish,CC-CEDICT,vegetable_fungus,food_item
+龍眼,longan fruit,longan fruit,CC-CEDICT,fruit_nut,food_item
+瓠,gourd,gourd,CC-CEDICT,vegetable_fungus,food_item
+蔗,sugar cane,sugar cane,CC-CEDICT,fruit_nut,food_item
+稷,millet,millet,CC-CEDICT,grain_legume,food_item
+山藥,Chinese yam (Dioscorea polystachya),Chinese yam,CC-CEDICT,vegetable_fungus,food_item
+餚,"cooked dishes, viands","cooked dishes, viands",AI-assisted,meal_general,eating_word
+胡椒,black pepper,black pepper,AI-assisted,seasoning_condiment,food_item
+蜆,freshwater clam,freshwater clam,AI-assisted,aquatic,food_item
+葷,meat or pungent foods,meat or pungent foods,AI-assisted,meal_general,eating_word
+鱉,softshell turtle,softshell turtle,CC-CEDICT,aquatic,food_item
+人參,ginseng,ginseng,CC-CEDICT,medicinal_or_herbal,medicinal
+糯米,glutinous rice (Oryza sativa var. glutinosa),glutinous rice,CC-CEDICT,grain_legume,food_item
+酒席,feast; banquet,feast,CC-CEDICT,meal_general,eating_word
+杏仁,apricot kernel,apricot kernel,AI-assisted,fruit_nut,food_item
+柿,persimmon,persimmon,CC-CEDICT,fruit_nut,food_item
+菌,"mushroom, fungus","mushroom, fungus",AI-assisted,vegetable_fungus,food_item
+雉,ringed pheasant,ringed pheasant,CC-CEDICT,meat_poultry_egg,food_item
+蛋,egg,egg,AI-assisted,meat_poultry_egg,food_item
+菖蒲,Acorus calamus,Acorus calamus,CC-CEDICT,medicinal_or_herbal,medicinal
+瓜子,melon seed,melon seed,CC-CEDICT,fruit_nut,food_item
+木瓜,Chinese quince (mugua),Chinese quince (mugua),AI-assisted,fruit_nut,food_item
+饅頭,steamed bun,steamed bun,CC-CEDICT,prepared_food,food_item
+石榴,pomegranate,pomegranate,CC-CEDICT,fruit_nut,food_item
+秋油,high-grade soy sauce (autumn-pressed),high-grade soy sauce (autum…,AI-assisted,seasoning_condiment,food_item
+膾,chopped meat or fish,chopped meat or fish,CC-CEDICT,prepared_food,food_item
+陳皮,dried tangerine peel (used in cuisine and traditional Chinese medicine),dried tangerine peel,CC-CEDICT,seasoning_condiment,food_item
+鴿,pigeon; dove,pigeon,CC-CEDICT,meat_poultry_egg,food_item
+醴,sweet wine,sweet wine,CC-CEDICT,beverage,food_item
+綠豆,mung bean,mung bean,CC-CEDICT,grain_legume,food_item
+芝麻,sesame (seed),sesame (seed),CC-CEDICT,seasoning_condiment,food_item
+鮓,fermented fish or meat (zha),fermented fish or meat (zha),AI-assisted,prepared_food,food_item
+芹,Chinese celery,Chinese celery,CC-CEDICT,vegetable_fungus,food_item
+膳,meals,meals,CC-CEDICT,meal_general,eating_word
+雞子,chicken egg,chicken egg,AI-assisted,meat_poultry_egg,food_item
+餡,"filling; stuffing (for dumplings, pies etc)",filling,CC-CEDICT,prepared_food,food_item
+橙,orange,orange,AI-assisted,fruit_nut,food_item
+花椒,Sichuan pepper,Sichuan pepper,CC-CEDICT,seasoning_condiment,food_item
+粳米,polished round-grained nonglutinous rice (Japonica rice),japonica rice,CC-CEDICT,grain_legume,food_item
+櫻桃,cherry,cherry,CC-CEDICT,fruit_nut,food_item
+豆腐,tofu,tofu,CC-CEDICT,prepared_food,food_item
+白麵,wheat flour,wheat flour,CC-CEDICT,grain_legume,food_item
+橄欖,Chinese olive,Chinese olive,CC-CEDICT,fruit_nut,food_item
+豉,salted fermented beans,salted fermented beans,CC-CEDICT,seasoning_condiment,food_item
+菽,legumes (peas and beans),legumes (peas and beans),CC-CEDICT,grain_legume,food_item
+晚飯,evening meal,evening meal,CC-CEDICT,meal_general,eating_word
+蕨,bracken fern,bracken fern,AI-assisted,vegetable_fungus,food_item
+胡麻,sesame,sesame,CC-CEDICT,seasoning_condiment,food_item
+酒店,wine shop,wine shop,CC-CEDICT,food_establishment,food_item
+秫,glutinous sorghum,glutinous sorghum,CC-CEDICT,grain_legume,food_item
+粳,round-grained nonglutinous rice (Japonica rice),japonica rice,CC-CEDICT,grain_legume,food_item
+當歸,Angelica sinensis,Angelica sinensis,CC-CEDICT,medicinal_or_herbal,medicinal
+齏,pickled or minced vegetables,pickled or minced vegetables,AI-assisted,prepared_food,food_item
+薤,Allium bakeri,Allium bakeri,CC-CEDICT,vegetable_fungus,food_item
+鯽,crucian carp,crucian carp,AI-assisted,aquatic,food_item
+燒酒,distilled liquor (shaojiu),distilled liquor (shaojiu),AI-assisted,beverage,food_item
+白糖,(refined) white sugar,(refined) white sugar,CC-CEDICT,seasoning_condiment,food_item
+醪,wine or liquor with sediment,wine or liquor with sediment,CC-CEDICT,beverage,food_item
+酒樓,"wine house, restaurant","wine house, restaurant",AI-assisted,food_establishment,food_item
+螃蟹,crab,crab,CC-CEDICT,aquatic,food_item
+大豆,soybean,soybean,CC-CEDICT,grain_legume,food_item
+薄荷,mint (plant),mint,CC-CEDICT,seasoning_condiment,food_item
+砂仁,"Amomom (fructus Amomi), plant used in Chinese medicine",amomum fruit (sharen),CC-CEDICT,medicinal_or_herbal,medicinal
+小麥,wheat,wheat,CC-CEDICT,grain_legume,food_item
+蓮子,lotus seed,lotus seed,CC-CEDICT,fruit_nut,food_item
+酥油,"butter, ghee","butter, ghee",AI-assisted,dairy,food_item
+蠔,oyster,oyster,CC-CEDICT,aquatic,food_item
+麻油,sesame oil,sesame oil,CC-CEDICT,seasoning_condiment,food_item
+紫蘇,beefsteak plant,beefsteak plant,CC-CEDICT,seasoning_condiment,food_item
+鰣,Reeves shad,Reeves shad,AI-assisted,aquatic,food_item
+大麥,barley,barley,CC-CEDICT,grain_legume,food_item
+蘑菇,mushroom,mushroom,CC-CEDICT,vegetable_fungus,food_item
+香油,sesame oil,sesame oil,CC-CEDICT,seasoning_condiment,food_item
+蓴,water shield (chun),water shield (chun),AI-assisted,vegetable_fungus,food_item
+豕,hog,hog,CC-CEDICT,meat_poultry_egg,food_item
+糯,glutinous rice,glutinous rice,CC-CEDICT,grain_legume,food_item
+沙糖,granulated sugar,granulated sugar,AI-assisted,seasoning_condiment,food_item
+草果,black cardamom,black cardamom,CC-CEDICT,seasoning_condiment,food_item
+鱸,common perch,common perch,CC-CEDICT,aquatic,food_item
+松子,pine nut,pine nut,CC-CEDICT,fruit_nut,food_item
+粽,rice dumplings wrapped in leaves,rice dumplings wrapped in l…,CC-CEDICT,prepared_food,food_item
+餳,maltose syrup,maltose syrup,CC-CEDICT,seasoning_condiment,food_item
+醞,brewed wine,brewed wine,AI-assisted,beverage,food_item
+鱔,Chinese yellow eel,Chinese yellow eel,CC-CEDICT,aquatic,food_item
+鯗,dried fish,dried fish,CC-CEDICT,aquatic,food_item
+燕窩,edible bird's nest,edible bird's nest,CC-CEDICT,aquatic,food_item
+天門冬,"asparagus root (tianmendong, medicinal)",asparagus root (tianmendong…,AI-assisted,medicinal_or_herbal,medicinal
+芡,Gorgon plant,Gorgon plant,CC-CEDICT,fruit_nut,food_item
+豬肉,pork,pork,CC-CEDICT,meat_poultry_egg,food_item
+白朮,Atractylodes macrocephala (a medicinal plant); (esp.) its rhizome,atractylodes rhizome,CC-CEDICT,medicinal_or_herbal,medicinal
+葡萄,grape,grape,CC-CEDICT,fruit_nut,food_item
+黃精,King Solomon's seal (plant of genus Polygonatum),King Solomon's seal,CC-CEDICT,medicinal_or_herbal,medicinal
+笋,bamboo shoot,bamboo shoot,AI-assisted,vegetable_fungus,food_item
+柚,pomelo (Citrus maxima or C. grandis),pomelo,CC-CEDICT,fruit_nut,food_item
+茄子,eggplant (Solanum melongena L.),eggplant,CC-CEDICT,vegetable_fungus,food_item
+火腿,ham,ham,CC-CEDICT,prepared_food,food_item
+薯,"yam, tuber","yam, tuber",AI-assisted,vegetable_fungus,food_item
+莧,amaranth (genus Amaranthus),amaranth (genus Amaranthus),CC-CEDICT,vegetable_fungus,food_item
+黃連,"Chinese goldthread (Coptis chinensis), rhizome used in medicine",Chinese goldthread,CC-CEDICT,medicinal_or_herbal,medicinal
+酪,"fermented milk, curd","fermented milk, curd",AI-assisted,dairy,food_item
+酒庫,official wine store,official wine store,AI-assisted,food_establishment,food_item
+鱟,horseshoe crab,horseshoe crab,CC-CEDICT,aquatic,food_item
+菓子,fruit; pastries,fruit,AI-assisted,fruit_nut,food_item
+糜,gruel; broomcorn millet,gruel,AI-assisted,prepared_food,food_item
+牛乳,cow's milk,cow's milk,CC-CEDICT,dairy,food_item
+鱠,minced raw fish,minced raw fish,AI-assisted,prepared_food,food_item
+胡桃,walnut,walnut,CC-CEDICT,fruit_nut,food_item
+早飯,breakfast,breakfast,CC-CEDICT,meal_general,eating_word
+楊梅,"red bayberry (Myrica rubra), aka Chinese bayberry",red bayberry,CC-CEDICT,fruit_nut,food_item
+菰,wild rice (Zizania),wild rice (Zizania),AI-assisted,vegetable_fungus,food_item
+核桃,walnut,walnut,CC-CEDICT,fruit_nut,food_item
+蕈,mushroom,mushroom,AI-assisted,vegetable_fungus,food_item
+獐,river deer,river deer,CC-CEDICT,meat_poultry_egg,food_item
+栗子,chestnut,chestnut,CC-CEDICT,fruit_nut,food_item
+細辛,Manchurian wild ginger (family Asarum),Manchurian wild ginger (fam…,CC-CEDICT,medicinal_or_herbal,medicinal
+百合,lily bulb,lily bulb,AI-assisted,vegetable_fungus,food_item
+烏梅,smoked plum (wumei),smoked plum (wumei),AI-assisted,fruit_nut,food_item
+乾薑,dried ginger,dried ginger,CC-CEDICT,seasoning_condiment,food_item
+炊餅,steamed bun,steamed bun,AI-assisted,prepared_food,food_item
+白米,(polished) rice,(polished) rice,CC-CEDICT,grain_legume,food_item
+鰻,eel (Anguilla japonica),eel,CC-CEDICT,aquatic,food_item
+金華酒,Jinhua wine,Jinhua wine,AI-assisted,beverage,food_item
+李子,plum,plum,CC-CEDICT,fruit_nut,food_item
+點茶,whisked tea,whisked tea,AI-assisted,beverage,food_item
+豬油,lard,lard,CC-CEDICT,seasoning_condiment,food_item
+生菜,raw vegetables; lettuce,raw vegetables,AI-assisted,vegetable_fungus,food_item
+鶉,quail,quail,CC-CEDICT,meat_poultry_egg,food_item
+蔓菁,turnip,turnip,CC-CEDICT,vegetable_fungus,food_item
+西瓜,watermelon,watermelon,CC-CEDICT,fruit_nut,food_item
+香蕈,"shiitake (Lentinus edodes), an edible mushroom",shiitake,CC-CEDICT,vegetable_fungus,food_item
+白魚,whitefish,whitefish,CC-CEDICT,aquatic,food_item
+飴,maltose syrup,maltose syrup,CC-CEDICT,seasoning_condiment,food_item
+野雞,pheasant,pheasant,CC-CEDICT,meat_poultry_egg,food_item
+冬瓜,"wax gourd (Cucurbitaceae, Benincasa hispida)",wax gourd,CC-CEDICT,vegetable_fungus,food_item
+牛膝,Achyranthes bidentata (root used in Chinese medicine),achyranthes root,CC-CEDICT,medicinal_or_herbal,medicinal
+官桂,Chinese cinnamon (Cinnamomum cassia),Chinese cinnamon,CC-CEDICT,seasoning_condiment,food_item
+蚶,small clam (Arca inflata),small clam,CC-CEDICT,aquatic,food_item
+菉豆,mung bean,mung bean,AI-assisted,grain_legume,food_item
+燒餅,baked sesame seed-coated cake,baked sesame seed-coated ca…,CC-CEDICT,prepared_food,food_item
+菓餡,fruit filling,fruit filling,AI-assisted,prepared_food,food_item
+黃魚,yellow croaker (fish),yellow croaker (fish),CC-CEDICT,aquatic,food_item
+茶坊,teahouse,teahouse,CC-CEDICT,food_establishment,food_item
+蛤蜊,clam,clam,CC-CEDICT,aquatic,food_item
+餛飩,wonton; Chinese ravioli (served in soup),wonton,CC-CEDICT,prepared_food,food_item
+漿水,fermented sour water (jiangshui),fermented sour water (jiang…,AI-assisted,beverage,food_item
+鵪鶉,quail,quail,CC-CEDICT,meat_poultry_egg,food_item
+菘,(cabbage),(cabbage),CC-CEDICT,vegetable_fungus,food_item
+川椒,Sichuan pepper,Sichuan pepper,AI-assisted,seasoning_condiment,food_item
+芫荽,coriander (Coriandrum sativum),coriander,CC-CEDICT,seasoning_condiment,food_item
+清醬,clear soy sauce,clear soy sauce,AI-assisted,seasoning_condiment,food_item
+薏苡,Job's tears (Coix lacryma-jobi); adlay millet; Chinese pearl barley,Job's tears,CC-CEDICT,medicinal_or_herbal,medicinal
+包子,baozi; bao (steamed stuffed bun),baozi,CC-CEDICT,prepared_food,food_item
+果實,fruit (produced by a plant),fruit (produced by a plant),CC-CEDICT,fruit_nut,food_item
+縮砂,amomum seed (sharen),amomum seed (sharen),AI-assisted,seasoning_condiment,food_item
+何首烏,Chinese knotweed (Polygonum multiflorum),Chinese knotweed,CC-CEDICT,medicinal_or_herbal,medicinal
+筵席,banquet,banquet,CC-CEDICT,meal_general,eating_word
+蝦米,"small shrimp; dried, shelled shrimps",small shrimp,CC-CEDICT,aquatic,food_item
+砂糖,granulated sugar,granulated sugar,CC-CEDICT,seasoning_condiment,food_item
+蠣,oyster,oyster,CC-CEDICT,aquatic,food_item
+麪,flour; noodles,flour,AI-assisted,grain_legume,food_item
+酒肆,wine shop,wine shop,CC-CEDICT,food_establishment,food_item
+肴,meat dishes,meat dishes,CC-CEDICT,meal_general,eating_word
+牛肉,beef,beef,CC-CEDICT,meat_poultry_egg,food_item
+木耳,wood ear; jelly ear (edible fungus),wood ear,CC-CEDICT,vegetable_fungus,food_item
+雞蛋,(chicken) egg,(chicken) egg,CC-CEDICT,meat_poultry_egg,food_item
+酒家,"wine shop, restaurant","wine shop, restaurant",AI-assisted,food_establishment,food_item
+米飯,(cooked) rice,(cooked) rice,CC-CEDICT,prepared_food,food_item
+薑汁,ginger juice,ginger juice,AI-assisted,seasoning_condiment,food_item
+牛奶,cow's milk,cow's milk,CC-CEDICT,dairy,food_item
+菓品,fruit and sweets,fruit and sweets,AI-assisted,fruit_nut,food_item
+甘蔗,sugar cane,sugar cane,CC-CEDICT,fruit_nut,food_item
+椰子,a coconut palm,a coconut palm,CC-CEDICT,fruit_nut,food_item
+梅子,plum,plum,CC-CEDICT,fruit_nut,food_item
+銀杏,ginkgo,ginkgo,CC-CEDICT,fruit_nut,food_item
+米粉,rice flour,rice flour,CC-CEDICT,grain_legume,food_item
+蓽撥,long pepper,long pepper,AI-assisted,seasoning_condiment,food_item
+回回豆子,chickpeas (lit. 'Hui beans'),chickpeas (lit. 'Hui beans'),AI-assisted,grain_legume,food_item
+白菜,"Chinese cabbage, esp. napa cabbage (Brassica rapa subsp. pekinensis)",Chinese cabbage,CC-CEDICT,vegetable_fungus,food_item
+肉湯,meat soup,meat soup,CC-CEDICT,prepared_food,food_item
+餑,cake,cake,CC-CEDICT,beverage,food_item
+蕎麥,buckwheat,buckwheat,CC-CEDICT,grain_legume,food_item
+枇杷,loquat tree (Eriobotrya japonica),loquat tree,CC-CEDICT,fruit_nut,food_item
+韭菜,"garlic chives (Allium tuberosum), aka Chinese chives",garlic chives,CC-CEDICT,vegetable_fungus,food_item
+蒲桃,rose apple (Syzygium jambos),rose apple,CC-CEDICT,fruit_nut,food_item
+萵苣,lettuce (Lactuca sativa),lettuce,CC-CEDICT,vegetable_fungus,food_item
+麂,muntjac,muntjac,CC-CEDICT,meat_poultry_egg,food_item
+猪,hog,hog,CC-CEDICT,meat_poultry_egg,food_item
+蒸餅,steamed bun or cake,steamed bun or cake,AI-assisted,prepared_food,food_item
+糖霜,sugar crystals (tangshuang),sugar crystals (tangshuang),AI-assisted,seasoning_condiment,food_item
+芡實,Gorgon fruit,Gorgon fruit,CC-CEDICT,medicinal_or_herbal,medicinal
+炒麵,parched flour; fried noodles,parched flour,AI-assisted,grain_legume,food_item
+冰糖,crystal sugar,crystal sugar,CC-CEDICT,seasoning_condiment,food_item
+薺,shepherd's purse,shepherd's purse,AI-assisted,vegetable_fungus,food_item
+蔗漿,sugar-cane juice,sugar-cane juice,AI-assisted,beverage,food_item
+粟米,husked millet,husked millet,AI-assisted,grain_legume,food_item
+鱘,sturgeon,sturgeon,CC-CEDICT,aquatic,food_item
+生姜,fresh ginger,fresh ginger,CC-CEDICT,seasoning_condiment,food_item
+紅棗,jujube,jujube,CC-CEDICT,fruit_nut,food_item
+荈,tea (late-picked leaf),tea (late-picked leaf),AI-assisted,beverage,food_item
+瓜果,fruit (plural sense),fruit (plural sense),CC-CEDICT,fruit_nut,food_item
+乳餅,pressed milk cake,pressed milk cake,AI-assisted,dairy,food_item
+黃瓜,cucumber,cucumber,CC-CEDICT,vegetable_fungus,food_item
+蕪菁,turnip,turnip,CC-CEDICT,vegetable_fungus,food_item
+豆豉,fermented black beans,fermented black beans,AI-assisted,seasoning_condiment,food_item
+菱角,"water caltrop (Trapa species), aquatic plant with edible seeds",water caltrop,CC-CEDICT,vegetable_fungus,food_item
+醢,minced meat,minced meat,CC-CEDICT,prepared_food,food_item
+酒漿,wine,wine,CC-CEDICT,beverage,food_item
+羊羔,lamb,lamb,CC-CEDICT,meat_poultry_egg,food_item
+油餅,deep-fried doughcake,deep-fried doughcake,CC-CEDICT,prepared_food,food_item
+食店,eatery,eatery,AI-assisted,food_establishment,food_item
+小米,foxtail millet,foxtail millet,AI-assisted,grain_legume,food_item
+佛手,Buddha's hand; fingered citron (Citrus medica var. sarcodactylis),Buddha's hand,CC-CEDICT,fruit_nut,food_item
+粉團,glutinous rice ball,glutinous rice ball,AI-assisted,prepared_food,food_item
+冬筍,winter bamboo shoots (smaller and tenderer as a result of being dug out before they come out of the soil),winter bamboo shoots,CC-CEDICT,vegetable_fungus,food_item
+彘,swine,swine,CC-CEDICT,meat_poultry_egg,food_item
+白蜜,white honey,white honey,AI-assisted,seasoning_condiment,food_item
+芥菜,leaf mustard (Brassica juncea),leaf mustard,CC-CEDICT,vegetable_fungus,food_item
+月餅,mooncake (esp. for the Mid-Autumn Festival),mooncake,CC-CEDICT,prepared_food,food_item
+丁皮,clove bark,clove bark,AI-assisted,seasoning_condiment,food_item
+果品,fruit,fruit,CC-CEDICT,fruit_nut,food_item
+香櫞,citron (Citrus medica),citron,CC-CEDICT,fruit_nut,food_item
+蟛蜞,crab of family Sesarmidae,crab of family Sesarmidae,CC-CEDICT,aquatic,food_item
+甜瓜,muskmelon,muskmelon,CC-CEDICT,fruit_nut,food_item
+醬油,soy sauce,soy sauce,CC-CEDICT,seasoning_condiment,food_item
+瓜仁,melon-seed kernels,melon-seed kernels,AI-assisted,fruit_nut,food_item
+肉桂,Chinese cinnamon (Cinnamomum cassia),Chinese cinnamon,CC-CEDICT,seasoning_condiment,food_item
+臘肉,meat that has been cured and air-dried in the cold (esp. during the 12th lunar month),cured meat,CC-CEDICT,prepared_food,food_item
+芥末,mustard,mustard,CC-CEDICT,seasoning_condiment,food_item
+飮,to drink,to drink,AI-assisted,meal_general,eating_word
+海參,sea cucumber,sea cucumber,CC-CEDICT,aquatic,food_item
+水母,jellyfish,jellyfish,CC-CEDICT,aquatic,food_item
+脂麻,sesame,sesame,AI-assisted,seasoning_condiment,food_item
+麥門冬,"dwarf lilyturf (Ophiopogon japonicus), whose tuber is used in TCM",dwarf lilyturf,CC-CEDICT,medicinal_or_herbal,medicinal
+粢,common millet,common millet,CC-CEDICT,grain_legume,food_item
+胡蘿蔔,carrot,carrot,CC-CEDICT,vegetable_fungus,food_item
+猪肉,pork,pork,CC-CEDICT,meat_poultry_egg,food_item
+糯米粉,glutinous rice flour,glutinous rice flour,CC-CEDICT,grain_legume,food_item
+葡萄酒,(grape) wine,(grape) wine,CC-CEDICT,beverage,food_item
+魚子,fish eggs; roe,fish eggs,CC-CEDICT,aquatic,food_item
+黃酒,"""yellow wine"" (mulled rice wine, usually served warm)",yellow wine,CC-CEDICT,beverage,food_item
+糍,glutinous rice cake,glutinous rice cake,AI-assisted,prepared_food,food_item
+湯餅,noodle soup (tangbing),noodle soup (tangbing),AI-assisted,prepared_food,food_item
+胡荽,coriander; cilantro,coriander,CC-CEDICT,seasoning_condiment,food_item
+杏子,apricot,apricot,CC-CEDICT,fruit_nut,food_item
+鹿肉,venison,venison,CC-CEDICT,meat_poultry_egg,food_item
+蟶,razor clam,razor clam,AI-assisted,aquatic,food_item
+竹筍,bamboo shoot,bamboo shoot,CC-CEDICT,vegetable_fungus,food_item
+棗兒,jujube,jujube,AI-assisted,fruit_nut,food_item
+荸薺,Chinese water chestnut (Eleocharis dulcis),Chinese water chestnut,CC-CEDICT,vegetable_fungus,food_item
+蔞葉,betel leaf,betel leaf,AI-assisted,vegetable_fungus,food_item
+茶肆,teahouse,teahouse,AI-assisted,food_establishment,food_item
+莧菜,amaranth greens (genus Amaranthus),amaranth greens (genus Amar…,CC-CEDICT,vegetable_fungus,food_item
+魚翅,shark fin,shark fin,CC-CEDICT,aquatic,food_item
+兔絲子,dodder seed (medicinal),dodder seed (medicinal),AI-assisted,medicinal_or_herbal,medicinal
+巴戟,"morinda root (Morinda officinalis), plant used in Chinese medicine",morinda root,CC-CEDICT,medicinal_or_herbal,medicinal
+胡餅,sesame flatbread (hubing),sesame flatbread (hubing),AI-assisted,prepared_food,food_item
+乳酪,"cheese, curd","cheese, curd",AI-assisted,dairy,food_item
+石榴子,pomegranate seeds,pomegranate seeds,AI-assisted,fruit_nut,food_item
+赤豆,adzuki bean,adzuki bean,AI-assisted,grain_legume,food_item
+蘿菔,radish,radish,AI-assisted,vegetable_fungus,food_item
+蜜餞,food preserved in sugar or honey,food preserved in sugar or…,CC-CEDICT,prepared_food,food_item
+湯藥,tisane,tisane,CC-CEDICT,medicinal_or_herbal,medicinal
+春餅,"spring pancake, a Chinese flatbread wrap",spring pancake,CC-CEDICT,prepared_food,food_item
+醯,vinegar,vinegar,AI-assisted,seasoning_condiment,food_item
+青梅,green plum,green plum,AI-assisted,fruit_nut,food_item
+菊花酒,chrysanthemum wine,chrysanthemum wine,AI-assisted,beverage,food_item
+午飯,lunch,lunch,CC-CEDICT,meal_general,eating_word
+水團,boiled glutinous dumpling,boiled glutinous dumpling,AI-assisted,prepared_food,food_item
+茭白,water bamboo (wild-rice stem),water bamboo (wild-rice ste…,AI-assisted,vegetable_fungus,food_item
+地骨皮,wolfberry root bark (medicinal),wolfberry root bark (medici…,AI-assisted,medicinal_or_herbal,medicinal
+菜油,rapeseed oil; canola oil,rapeseed oil,CC-CEDICT,seasoning_condiment,food_item
+煎餅,"jianbing, a savory Chinese crêpe",jianbing,CC-CEDICT,prepared_food,food_item
+蓽澄茄,cubeb pepper,cubeb pepper,AI-assisted,seasoning_condiment,food_item
+肉蓯蓉,cistanche (medicinal),cistanche (medicinal),AI-assisted,medicinal_or_herbal,medicinal
+海菜,seaweed,seaweed,AI-assisted,vegetable_fungus,food_item
+宴集,banquet gathering,banquet gathering,AI-assisted,meal_general,eating_word
+沙魚,shark,shark,AI-assisted,aquatic,food_item
+兔肉,rabbit meat,rabbit meat,AI-assisted,meat_poultry_egg,food_item
+橡子,acorn,acorn,CC-CEDICT,fruit_nut,food_item
+秈,indica rice,indica rice,AI-assisted,grain_legume,food_item
+蓮蓬,lotus seed head,lotus seed head,CC-CEDICT,fruit_nut,food_item
+鯊,shark,shark,CC-CEDICT,aquatic,food_item
+椰漿,coconut milk,coconut milk,CC-CEDICT,beverage,food_item
+屠蘇,Tusu wine (New Year medicinal wine),Tusu wine (New Year medicin…,AI-assisted,beverage,food_item
+葛粉,starch of pueraria root,starch of pueraria root,CC-CEDICT,grain_legume,food_item
+蜂蜜,honey,honey,CC-CEDICT,seasoning_condiment,food_item
+鱖,mandarin fish,mandarin fish,CC-CEDICT,aquatic,food_item
+裹蒸,leaf-wrapped steamed rice,leaf-wrapped steamed rice,AI-assisted,prepared_food,food_item
+麫,flour; noodles,flour,AI-assisted,grain_legume,food_item
+苦蕒,bitter lettuce (kumai),bitter lettuce (kumai),AI-assisted,vegetable_fungus,food_item
+萊菔,radish,radish,CC-CEDICT,vegetable_fungus,food_item
+江瑤,pen shell (jiangyao),pen shell (jiangyao),AI-assisted,aquatic,food_item
+淡菜,dried mussel,dried mussel,AI-assisted,aquatic,food_item
+葛根,"tuber of the kudzu vine (Pueraria lobata), used in Chinese medicine",kudzu root,CC-CEDICT,vegetable_fungus,food_item
+豬肚,pork tripe,pork tripe,CC-CEDICT,meat_poultry_egg,food_item
+黃芽菜,yellow-sprout cabbage,yellow-sprout cabbage,AI-assisted,vegetable_fungus,food_item
+肉豆蔻,nutmeg (Myristica fragrans Houtt),nutmeg,CC-CEDICT,seasoning_condiment,food_item
+松仁,pine nut,pine nut,CC-CEDICT,fruit_nut,food_item
+烏欖,black olive (Canarium tramdenum),black olive,CC-CEDICT,fruit_nut,food_item
+紫菜,"edible seaweed of genus Porphyra or genus Pyropia, esp. one used to make dried sheets of nori",laver (seaweed),CC-CEDICT,vegetable_fungus,food_item
+冷淘,cold noodles (lengtao),cold noodles (lengtao),AI-assisted,prepared_food,food_item
+鯿,bream,bream,CC-CEDICT,aquatic,food_item
+烏賊,cuttlefish,cuttlefish,CC-CEDICT,aquatic,food_item
+魚行,fish market,fish market,AI-assisted,food_establishment,food_item
+金橘,kumquat,kumquat,CC-CEDICT,fruit_nut,food_item
+糯粉,glutinous rice flour,glutinous rice flour,AI-assisted,grain_legume,food_item
+芋頭,taro,taro,CC-CEDICT,vegetable_fungus,food_item
+杏酪,apricot-kernel porridge,apricot-kernel porridge,AI-assisted,prepared_food,food_item
+酥餅,flaky pastry,flaky pastry,AI-assisted,prepared_food,food_item
+飴糖,malt sugar,malt sugar,CC-CEDICT,seasoning_condiment,food_item
+小食,snack; nibbles,snack,CC-CEDICT,prepared_food,food_item
+桂皮,Chinese cinnamon (Cinnamonum cassia),Chinese cinnamon,CC-CEDICT,seasoning_condiment,food_item
+雞豆,a bean (jidou; identification uncertain),jidou bean (uncertain),AI-assisted,grain_legume,food_item
+苦菜,bitter greens,bitter greens,AI-assisted,vegetable_fungus,food_item
+榛子,hazelnut,hazelnut,CC-CEDICT,fruit_nut,food_item
+醯醬,vinegar and sauce,vinegar and sauce,AI-assisted,seasoning_condiment,food_item
+香圓,citron,citron,AI-assisted,fruit_nut,food_item
+蕉子,banana,banana,AI-assisted,fruit_nut,food_item
+菠菜,spinach,spinach,CC-CEDICT,vegetable_fungus,food_item
+鴨蛋,duck egg,duck egg,AI-assisted,meat_poultry_egg,food_item
+馬乳,mare's milk,mare's milk,AI-assisted,dairy,food_item
+驢肉,donkey meat,donkey meat,AI-assisted,meat_poultry_egg,food_item
+蜀椒,Sichuan pepper,Sichuan pepper,AI-assisted,seasoning_condiment,food_item
+鮝,dried fish,dried fish,AI-assisted,aquatic,food_item
+豬蹄,pig trotters,pig trotters,CC-CEDICT,meat_poultry_egg,food_item
+素油,vegetable oil,vegetable oil,AI-assisted,seasoning_condiment,food_item
+山楂,Chinese hawthorn (Crataegus pinnatifida),Chinese hawthorn,CC-CEDICT,fruit_nut,food_item
+茨菰,"arrowhead (Sagittaria subulata, a water plant)",arrowhead,CC-CEDICT,vegetable_fungus,food_item
+菰米,wild-rice grain,wild-rice grain,AI-assisted,grain_legume,food_item
+春筍,springtime bamboo shoots,springtime bamboo shoots,CC-CEDICT,vegetable_fungus,food_item
+乾果,dried fruit,dried fruit,CC-CEDICT,fruit_nut,food_item
+人面子,renmianzi fruit (Dracontomelon),renmianzi fruit (Dracontome…,AI-assisted,fruit_nut,food_item
+欖仁,olive kernel,olive kernel,AI-assisted,fruit_nut,food_item
+饁,to carry food to laborers in the field,to carry food to laborers i…,CC-CEDICT,meal_general,eating_word
+波羅蜜,jackfruit,jackfruit,AI-assisted,fruit_nut,food_item
+田螺,river snail,river snail,CC-CEDICT,aquatic,food_item
+覆盆子,raspberry,raspberry,CC-CEDICT,medicinal_or_herbal,medicinal
+秫米,grain of glutinous sorghum,grain of glutinous sorghum,CC-CEDICT,grain_legume,food_item
+藕粉,lotus-root starch,lotus-root starch,AI-assisted,grain_legume,food_item
+乾姜,dried ginger,dried ginger,AI-assisted,seasoning_condiment,food_item
+炒面,parched flour; fried noodles,parched flour,AI-assisted,grain_legume,food_item
+扶留,betel vine,betel vine,AI-assisted,vegetable_fungus,food_item
+落花生,peanut (the plant),peanut (the plant),CC-CEDICT,fruit_nut,food_item
+蒟醬,betel-pepper paste (jujiang),betel-pepper paste (jujiang),AI-assisted,seasoning_condiment,food_item
+茶館,teahouse,teahouse,CC-CEDICT,food_establishment,food_item
+刀魚,tapertail anchovy (Coilia ectenes),tapertail anchovy,CC-CEDICT,aquatic,food_item
+黃耆,milk vetch,milk vetch,CC-CEDICT,medicinal_or_herbal,medicinal
+蜂子,bee larvae,bee larvae,AI-assisted,other_food,food_item
+鹿脯,dried venison,dried venison,AI-assisted,prepared_food,food_item
+粉麵,"starch, flour","starch, flour",AI-assisted,grain_legume,food_item
+薺菜,shepherd's purse (Capsella bursa-pastoris),shepherd's purse,CC-CEDICT,vegetable_fungus,food_item
+麻團,sesame ball,sesame ball,AI-assisted,prepared_food,food_item
+海錯,seafood delicacy,seafood delicacy,CC-CEDICT,aquatic,food_item
+羊腦,sheep's brain,sheep's brain,AI-assisted,meat_poultry_egg,food_item
+蟹黃,the ovary and digestive glands of a female crab (eaten as a delicacy),crab roe,CC-CEDICT,aquatic,food_item
+石首魚,yellow croaker,yellow croaker,AI-assisted,aquatic,food_item
+蓽茇,long pepper,long pepper,AI-assisted,seasoning_condiment,food_item
+胡瓜,cucumber,cucumber,CC-CEDICT,vegetable_fungus,food_item
+續斷,teasel root (medicinal),teasel root (medicinal),AI-assisted,medicinal_or_herbal,medicinal
+紅糖,brown sugar,brown sugar,CC-CEDICT,seasoning_condiment,food_item
+紹興酒,"Shaoxing wine a.k.a. ""yellow wine"", traditional Chinese wine made from glutinous rice and wheat",Shaoxing wine,CC-CEDICT,beverage,food_item
+苦瓜,"bitter melon (bitter gourd, balsam pear, balsam apple, leprosy gourd, bitter cucumber)",bitter melon,CC-CEDICT,vegetable_fungus,food_item
+茗茶,tea,tea,AI-assisted,beverage,food_item
+美醞,fine wine,fine wine,AI-assisted,beverage,food_item
+飯店,restaurant,restaurant,CC-CEDICT,food_establishment,food_item
+蟹膏,crab fat and roe,crab fat and roe,AI-assisted,aquatic,food_item
+水果,fruit,fruit,CC-CEDICT,fruit_nut,food_item
+麵醬,wheat-flour paste,wheat-flour paste,AI-assisted,seasoning_condiment,food_item
+鹹魚,salted fish,salted fish,CC-CEDICT,aquatic,food_item
+桃子,peach,peach,CC-CEDICT,fruit_nut,food_item
+百合粉,lily-bulb starch,lily-bulb starch,AI-assisted,grain_legume,food_item
+金團,golden dumpling (sweet ball),golden dumpling (sweet ball),AI-assisted,prepared_food,food_item
+水姜,tender ginger,tender ginger,AI-assisted,seasoning_condiment,food_item
+酸梅湯,sour plum drink,sour plum drink,AI-assisted,beverage,food_item
+鮮果,fresh fruit,fresh fruit,CC-CEDICT,fruit_nut,food_item
+黃芪,huangqi,huangqi,CC-CEDICT,medicinal_or_herbal,medicinal
+奶酥,butter biscuit,butter biscuit,CC-CEDICT,dairy,food_item
+湯糰,glutinous rice dumplings in soup,glutinous rice dumplings in…,AI-assisted,prepared_food,food_item
+甘薯,sweet potato (Ipomoea batatas),sweet potato,CC-CEDICT,vegetable_fungus,food_item
+番薯,sweet potato,sweet potato,CC-CEDICT,vegetable_fungus,food_item
+餻,cake,cake,AI-assisted,prepared_food,food_item
+慈姑,"arrowhead (Sagittaria subulata, a water plant)",arrowhead,CC-CEDICT,vegetable_fungus,food_item
+蝦醋,shrimp sauce (xiacu),shrimp sauce (xiacu),AI-assisted,seasoning_condiment,food_item
+果子行,fruit market,fruit market,AI-assisted,food_establishment,food_item
+餅店,cake shop,cake shop,AI-assisted,food_establishment,food_item
+粉皮,starch sheets,starch sheets,AI-assisted,prepared_food,food_item
+生啗,eaten raw,eaten raw,AI-assisted,meal_general,eating_word
+鯧,pomfret,pomfret,AI-assisted,aquatic,food_item
+湯團,glutinous rice dumplings in soup,glutinous rice dumplings in…,AI-assisted,prepared_food,food_item
+鰳,Chinese herring (Ilisha elongata),Chinese herring,CC-CEDICT,aquatic,food_item
+粉絲,bean vermicelli; mung bean starch noodles; cellophane noodles,bean vermicelli,CC-CEDICT,prepared_food,food_item
+麵條,noodles,noodles,CC-CEDICT,prepared_food,food_item
+鮑魚,abalone,abalone,CC-CEDICT,aquatic,food_item
+齋飯,food given to Buddhist monks as alms,food given to Buddhist monk…,CC-CEDICT,meal_general,eating_word
+六安茶,Lu'an tea,Lu'an tea,AI-assisted,beverage,food_item
+鷄子,chicken egg,chicken egg,AI-assisted,meat_poultry_egg,food_item
+餺飥,a type of short and wide noodle,a type of short and wide no…,CC-CEDICT,prepared_food,food_item
+芋粉,taro flour,taro flour,AI-assisted,grain_legume,food_item
+芝麻醬,sesame paste,sesame paste,CC-CEDICT,seasoning_condiment,food_item
+蠣房,oyster beds; oysters,oyster beds,AI-assisted,aquatic,food_item
+姜汁,ginger juice,ginger juice,AI-assisted,seasoning_condiment,food_item
+果點,fruit and pastries,fruit and pastries,AI-assisted,prepared_food,food_item
+惠泉酒,Huiquan wine,Huiquan wine,AI-assisted,beverage,food_item
+白果,ginkgo,ginkgo,CC-CEDICT,fruit_nut,food_item
+麵茶,flour tea (millet-flour porridge),flour tea (millet-flour por…,AI-assisted,beverage,food_item
+蔥末,chopped scallion,chopped scallion,AI-assisted,vegetable_fungus,food_item
+鴿蛋,pigeon egg,pigeon egg,AI-assisted,meat_poultry_egg,food_item
+南瓜,pumpkin,pumpkin,CC-CEDICT,vegetable_fungus,food_item
+芋粉團,taro dumpling,taro dumpling,AI-assisted,prepared_food,food_item
+武夷茶,Wuyi tea,Wuyi tea,AI-assisted,beverage,food_item
+蝦醬,shrimp paste,shrimp paste,CC-CEDICT,seasoning_condiment,food_item
+椰酒,coconut wine,coconut wine,AI-assisted,beverage,food_item
+屑茶,powdered tea,powdered tea,AI-assisted,beverage,food_item
+糉,zongzi (leaf-wrapped rice),zongzi (leaf-wrapped rice),AI-assisted,prepared_food,food_item
+蟻卵,ant eggs,ant eggs,AI-assisted,other_food,food_item
+肉行,meat market,meat market,AI-assisted,food_establishment,food_item
+宴聚,banquet,banquet,AI-assisted,meal_general,eating_word
+蔗糖,cane sugar,cane sugar,CC-CEDICT,seasoning_condiment,food_item
+黃皮子,wampee fruit,wampee fruit,AI-assisted,fruit_nut,food_item
+老姜,mature ginger,mature ginger,AI-assisted,seasoning_condiment,food_item
+酪水,"whey, milk drink","whey, milk drink",AI-assisted,dairy,food_item
+甜物,sweets,sweets,AI-assisted,other_food,food_item
+馬奶,mare's milk,mare's milk,AI-assisted,dairy,food_item
+扁食,dumplings,dumplings,AI-assisted,prepared_food,food_item
+素齋,vegetarian food,vegetarian food,CC-CEDICT,meal_general,eating_word
+生醬,fresh paste,fresh paste,AI-assisted,seasoning_condiment,food_item
+藥食,medicinal food,medicinal food,AI-assisted,medicinal_or_herbal,medicinal
+柿餅,dried persimmon,dried persimmon,CC-CEDICT,fruit_nut,food_item
+絲瓜,luffa; loofah; sponge gourd,luffa,CC-CEDICT,vegetable_fungus,food_item
+菟絲子,"dodder (Cuscuta sinensis, a parasitic vine with seeds used in medicine)",dodder seed,CC-CEDICT,medicinal_or_herbal,medicinal
+嫩姜,young ginger,young ginger,AI-assisted,seasoning_condiment,food_item
+杏仁茶,apricot-kernel tea,apricot-kernel tea,AI-assisted,beverage,food_item
+普洱茶,"Pu'er tea, a type of black tea produced in the Pu'er region of southwestern Yunnan",Pu'er tea,CC-CEDICT,beverage,food_item
+奶皮,milk skin,milk skin,AI-assisted,dairy,food_item
+麵衣,batter coating,batter coating,AI-assisted,prepared_food,food_item
+嫩肉,tender meat,tender meat,AI-assisted,meat_poultry_egg,food_item
+青團,green rice dumpling,green rice dumpling,AI-assisted,prepared_food,food_item
+果餡,fruit filling,fruit filling,AI-assisted,prepared_food,food_item
+餈,glutinous rice cake,glutinous rice cake,AI-assisted,prepared_food,food_item
+黑糖,unrefined sugar,unrefined sugar,CC-CEDICT,seasoning_condiment,food_item
+墨魚,cuttlefish,cuttlefish,CC-CEDICT,aquatic,food_item
+洋桃,carambola,carambola,AI-assisted,fruit_nut,food_item
+黃皮果,wampee fruit,wampee fruit,AI-assisted,fruit_nut,food_item
+秔米,non-glutinous rice,non-glutinous rice,AI-assisted,grain_legume,food_item
+番木瓜,papaya,papaya,CC-CEDICT,fruit_nut,food_item
+年糕,"nian gao, New Year cake, typically a sweet, steamed cake made with glutinous rice flour",New Year cake,CC-CEDICT,prepared_food,food_item

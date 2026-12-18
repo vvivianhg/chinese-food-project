@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-text="home/tab-title">A Taste of Literary China: Mapping Food Across Five Dynasties</title>
+  <meta name="description" content="An interactive digital humanities project mapping food in Chinese literature from the Tang to the Qing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600&family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("text-pending")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section class="hero">
+    <div class="bg-char" aria-hidden="true">食</div>
+    <div class="wrap">
+      <p class="kicker" data-text="home/hero-kicker">EAS407 · Final Project</p>
+      <h1 data-text="home/hero-title">A Taste of Literary China</h1>
+      <p class="subtitle" data-text="home/hero-subtitle">Mapping Food Across Five Dynasties</p>
+      <!-- Your text: content/01-introduction/introduction.md -->
+      <div data-content="01-introduction/introduction" data-placeholder="A short introduction to the project: its question, the corpus and what visitors can explore."></div>
+      <div class="hero-actions">
+        <a class="btn primary" href="map.html" data-text="home/button-map">Explore the map</a>
+        <a class="btn" href="trends.html" data-text="home/button-trends">See food trends</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section id="introduction" class="essay" data-hide-if-empty>
+      <h2 data-text="home/introduction-heading">Introduction</h2>
+      <!-- Your text: content/01-introduction/full-introduction.md -->
+      <div data-content="01-introduction/full-introduction" data-placeholder="Your full academic introduction."></div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section id="research-question" data-hide-if-empty>
+      <h2 data-text="home/research-question-heading">Research question</h2>
+      <!-- Your text: content/01-introduction/research-question.md -->
+      <div data-content="01-introduction/research-question" data-placeholder="Your research question."></div>
+    </section>
+
+    <h2 data-text="home/timeline-heading">Five dynasties, <span id="n-works"></span> works</h2>
+    <p class="muted" data-text="home/timeline-description">The corpus by dynasty. Works marked † have an uncertain dynasty assignment; select a title for its details.</p>
+    <div class="timeline" id="timeline"></div>
+
+    <hr class="frame-rule">
+
+    <h2 data-text="home/explore-heading">Explore</h2>
+    <ol class="contents">
+      <li><a href="methodology.html"><span><span class="t" data-text="home/explore-methodology-title">Methodology</span><span class="d" data-text="home/explore-methodology-text">How food references and places were extracted, reviewed and geocoded.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="map.html"><span><span class="t" data-text="home/explore-map-title">Interactive Map</span><span class="d" data-text="home/explore-map-text">Food–place references from the texts, plotted on historical locations.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="trends.html"><span><span class="t" data-text="home/explore-trends-title">Graphs &amp; Findings</span><span class="d" data-text="home/explore-trends-text">How often food is mentioned, by dynasty, genre, work, category and individual food.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="limitations.html"><span><span class="t" data-text="home/explore-limitations-title">Limitations &amp; Conclusion</span><span class="d" data-text="home/explore-limitations-text">The limitations of this project and my conclusions.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="sources.html"><span><span class="t" data-text="home/explore-sources-title">Sources &amp; Data</span><span class="d" data-text="home/explore-sources-text">Primary texts, data credits and downloads.</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+    </ol>
+
+  </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="data/site-data.js"></script>
+<script src="js/common.js"></script>
+<script src="data/content.js"></script>
+<script src="js/content.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

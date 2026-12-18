@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-text="food-trends/tab-title">Food Trends · Tasting Through Literary China</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600&family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("text-pending")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <p class="kicker" data-text="food-trends/kicker">Food trends</p>
+    <h1 data-text="food-trends/title">How often food appears</h1>
+    <!-- Your text: content/03-food-trends/introduction.md -->
+    <div data-content="03-food-trends/introduction" data-placeholder="Introduce the questions these charts address."></div>
+  </div>
+
+  <div class="controls" role="group" aria-label="Chart settings for the whole page">
+    <div class="control"><span class="lab" style="font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)">Count specification</span>
+      <div class="seg" id="spec"><button type="button" data-v="std" aria-pressed="true">Standard</button><button type="button" data-v="cons" aria-pressed="false">Conservative</button></div></div>
+  </div>
+  <p class="note" data-text="food-trends/rates-note">Rates are food references per 10,000 Chinese characters. <em>Standard</em> counts every dictionary match; <em>conservative</em> leaves out ambiguous single-character terms that often have non-food meanings. <em>Pooled</em> divides all references by all characters, so long works weigh more; <em>equal-work</em> averages the rates of the works, so each work counts the same.</p>
+
+  <section id="works">
+    <h2 data-text="food-trends/works-heading">By work</h2>
+    <div class="controls"><div class="control"><span class="lab" style="font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)">Order</span>
+      <div class="seg" id="work-order"><button type="button" data-v="chron" aria-pressed="true">By dynasty</button><button type="button" data-v="rate" aria-pressed="false">By rate</button></div></div></div>
+    <figure class="chart"><div class="chart-box tall works"><div id="c-works" class="plot" role="img" aria-label="Food references per 10,000 characters in each of the 23 works"></div></div>
+      <figcaption data-text="food-trends/works-caption">Each bar is one work, coloured by dynasty. † marks an uncertain dynasty assignment.</figcaption></figure>
+  </section>
+
+  <section id="genre">
+    <h2 data-text="food-trends/genre-heading">Genre across dynasties</h2>
+    <figure class="chart"><div class="chart-box"><div id="c-genre" class="plot" role="img" aria-label="Food references per 10,000 characters by genre and dynasty"></div></div>
+      <figcaption data-text="food-trends/genre-caption">Each cell rests on one or two works (hover for the titles); a gap means that genre has no work in that dynasty.</figcaption></figure>
+  </section>
+
+  <section id="categories">
+    <h2 data-text="food-trends/categories-heading">Kinds of food</h2>
+    <div class="controls"><div class="control"><span class="lab" style="font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)">Measure</span>
+      <div class="seg" id="cat-mode"><button type="button" data-v="share" aria-pressed="true">Share of references</button><button type="button" data-v="rate" aria-pressed="false">Per 10,000 characters</button></div></div></div>
+    <figure class="chart"><div class="chart-box tall"><div id="c-cat" class="plot" role="img" aria-label="Food categories by dynasty"></div></div>
+      <figcaption data-text="food-trends/categories-caption">Food-item references only (standard specification), so the bars add up to the food-item totals used in the charts above; categories come from the project dictionary. General eating words (食, 飲 …) and medicinal terms are counted separately and not shown.</figcaption></figure>
+    <!-- Your text (one box after the "By work", "Genre across dynasties" and "Kinds of food" charts): content/03-food-trends/works-and-genre.md -->
+    <div data-content="03-food-trends/works-and-genre" data-placeholder="Your discussion of the charts above."></div>
+  </section>
+
+  <section id="relationships">
+    <h2 data-text="food-trends/relationships-heading">Relationship to place</h2>
+    <div class="controls"><div class="control"><span class="lab" style="font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)">Show</span>
+      <div class="seg" id="rel-mode"><button type="button" data-v="total" aria-pressed="true">All dynasties</button><button type="button" data-v="dynasty" aria-pressed="false">By dynasty</button></div></div></div>
+    <figure class="chart"><div class="chart-box"><div id="c-rel" class="plot" role="img" aria-label="Reviewed food–place references by relationship to place"></div></div>
+      <figcaption data-text="food-trends/relationships-caption">Reviewed food–place passages by how the food relates to the place, as classified in the AI-assisted contextual review (not human-verified). Each passage is counted once, including passages whose places are overseas or unresolved and so are not on the map.</figcaption></figure>
+    <!-- Your text: content/03-food-trends/relationship-chart.md -->
+    <div data-content="03-food-trends/relationship-chart" data-placeholder="Your comments on the relationship-to-place chart."></div>
+  </section>
+
+  <section id="items">
+    <h2 data-text="food-trends/items-heading">Individual foods</h2>
+    <p class="muted" data-text="food-trends/items-description">Compare up to six of the <span id="n-items"></span> counted food-item terms across dynasties. Type a Chinese term (traditional characters, e.g. 茶, 荔枝, 豆腐) or an English meaning (tea, lychee, tofu), or browse the most frequent terms below. English meanings are short glosses from CC-CEDICT or AI-assisted (see <a href="sources.html#translations">Sources</a>).</p>
+    <div class="controls">
+      <div class="control"><label for="item-search">Add a food term</label><input type="search" id="item-search" list="item-list" placeholder="e.g. 茶 or tea"><datalist id="item-list"></datalist></div>
+      <div class="control"><span class="lab" style="font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)">Measure</span>
+        <div class="seg" id="item-mode"><button type="button" data-v="rate" aria-pressed="true">Per 10,000 characters</button><button type="button" data-v="n" aria-pressed="false">Count</button></div></div>
+    </div>
+    <div id="item-chips" style="display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem"></div>
+    <figure class="chart"><div class="chart-box"><div id="c-items" class="plot" role="img" aria-label="Selected food terms by dynasty"></div></div>
+      <figcaption data-text="food-trends/items-caption">Pooled rate per dynasty (all works of that dynasty together), standard specification. Single-character terms can include non-food uses.</figcaption></figure>
+
+    <h3 data-text="food-trends/top-terms-heading">Most frequent food terms</h3>
+    <div class="controls">
+      <div class="control"><label for="top-dyn">Dynasty</label><select id="top-dyn"></select></div>
+      <div class="control"><label for="top-cat">Category</label><select id="top-cat"></select></div>
+    </div>
+    <div class="table-scroll"><table class="data" id="top-table"></table></div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="vendor/plotly/plotly-basic.min.js"></script>
+<script src="data/site-data.js"></script>
+<script src="data/figures.js"></script>
+<script src="js/common.js"></script>
+<script src="data/content.js"></script>
+<script src="js/content.js"></script>
+<script src="js/trends.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-text="map/tab-title">Map · Tasting Through Literary China</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600&family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("text-pending")</script>
+  <link rel="stylesheet" href="css/map.css">
+</head>
+<body>
+<a class="skip" href="#filters">Skip to map filters</a>
+<a class="skip" href="#browser">Skip to the reference list</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <div class="map-layout">
+    <aside class="map-filters" id="filters" aria-label="Map filters">
+      <p class="kicker" data-text="map/kicker">Interactive map</p>
+      <h1 data-text="map/title">Food and place</h1>
+
+      <div class="counts" aria-live="polite">
+        <div><span class="n" id="c-refs"></span><span class="l">references shown</span></div>
+        <div><span class="n" id="c-combos"></span><span class="l">distinct work–food–place</span></div>
+        <div><span class="n" id="c-locs"></span><span class="l">locations</span></div>
+      </div>
+      <p class="count-line" id="count-line"></p>
+
+      <fieldset>
+        <legend data-text="map/filter-marker-style">Marker style</legend>
+        <div class="seg" role="group" aria-label="Marker style" id="style-seg">
+          <button type="button" data-v="dynasty" aria-pressed="true">By dynasty</button>
+          <button type="button" data-v="category" aria-pressed="false">By food category</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend data-text="map/filter-food-category">Food category</legend>
+        <div class="icon-filters" id="f-icons"></div>
+        <p class="tiny"><button type="button" class="linkish" id="icons-all">all</button> · <button type="button" class="linkish" id="icons-none">none</button></p>
+      </fieldset>
+
+      <fieldset><legend data-text="map/filter-relationship">Relationship to place</legend><div id="f-rel"></div></fieldset>
+
+      <fieldset>
+        <legend data-text="map/filter-food-work-genre">Food, work and genre</legend>
+        <div class="control"><label for="f-food">Search food (Chinese or English)</label><input type="search" id="f-food" placeholder="e.g. 荔枝, tea, salt"></div>
+        <div class="control"><label for="f-genre">Genre</label><select id="f-genre"></select></div>
+        <div class="control"><label for="f-work">Work</label><select id="f-work"></select></div>
+      </fieldset>
+
+      <fieldset>
+        <legend data-text="map/filter-evidence">Evidence</legend>
+        <div class="control"><label for="f-assoc">Association in the text</label>
+          <select id="f-assoc"><option value="all">Explicit and inferred</option><option value="explicit">Explicit only</option><option value="inferred">Inferred only</option></select></div>
+        <span class="lab">Review confidence</span>
+        <div id="f-conf"></div>
+        <label class="check"><input type="checkbox" id="f-cited"> Hide passages that cite earlier sources</label>
+        <label class="check" id="ann-filter" hidden><input type="checkbox" id="f-annotated"> Only references with my annotations (<span id="ann-count"></span>)</label>
+      </fieldset>
+
+      <fieldset>
+        <legend data-text="map/filter-locations">Locations</legend>
+        <label class="check"><input type="checkbox" id="f-approx" checked> Include approximate regional points</label>
+        <label class="check"><input type="checkbox" id="f-uncertain"> Include references that need verification</label>
+        <span class="lab">Marker size</span>
+        <div class="seg" role="group" aria-label="Marker size" id="weight-seg">
+          <button type="button" data-v="distinct" aria-pressed="true">Work–food pairs</button>
+          <button type="button" data-v="all" aria-pressed="false">All references</button>
+        </div>
+      </fieldset>
+      <p style="margin-top:1.2rem"><button class="btn" type="button" id="reset">Reset all filters</button></p>
+    </aside>
+
+    <div class="map-centre">
+      <div class="timeline-bar" id="timeline" role="group" aria-label="Dynasty selector"></div>
+      <div id="map" role="region" aria-label="Map of food–place references"></div>
+    </div>
+
+    <aside class="map-detail" id="detail" aria-live="polite" aria-label="Selected location"></aside>
+  </div>
+
+  <div class="wrap map-below">
+    <!-- Your text: content/02-map/map-discussion.md -->
+    <section id="map-discussion" data-hide-if-empty>
+      <div data-content="02-map/map-discussion" data-placeholder="Your discussion of the map, or guidance on how to read it."></div>
+    </section>
+
+    <section id="browser">
+      <h2 data-text="map/references-heading">All references shown on the map</h2>
+      <!-- Your text: content/02-map/all-references.md -->
+      <div class="muted" data-content="02-map/all-references" data-placeholder="Explain the table of references shown on the map."></div>
+      <div class="table-scroll"><table class="data" id="browser-table"></table></div>
+    </section>
+
+    <section id="offmap">
+      <h2 data-text="map/offmap-heading">Places without coordinates</h2>
+      <!-- Your text: content/02-map/places-without-coordinates.md -->
+      <div class="muted" data-content="02-map/places-without-coordinates" data-placeholder="Explain the places that are not plotted on the map."></div>
+      <details id="d-overseas"><summary data-text="map/overseas-title">Overseas places (<span id="n-overseas"></span>)</summary>
+        <!-- Your text: content/02-map/overseas-places.md -->
+        <div class="muted" data-content="02-map/overseas-places" data-placeholder="Explain the overseas places."></div>
+        <div id="l-overseas"></div></details>
+      <details id="d-unresolved" style="margin-top:1rem"><summary data-text="map/unresolved-title">Unresolved places (<span id="n-unresolved"></span>)</summary>
+        <!-- Your text: content/02-map/unresolved-places.md -->
+        <div class="muted" data-content="02-map/unresolved-places" data-placeholder="Explain the unresolved places."></div>
+        <div id="l-unresolved"></div></details>
+    </section>
+  </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="data/basemap.js"></script>
+<script src="data/site-data.js"></script>
+<script src="js/common.js"></script>
+<script src="data/content.js"></script>
+<script src="js/content.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>

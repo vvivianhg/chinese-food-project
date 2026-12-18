@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-text="methodology/tab-title">Methodology · Tasting Through Literary China</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600&family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("text-pending")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main" class="narrow">
+  <div class="page-head">
+    <p class="kicker" data-text="methodology/kicker">Methodology</p>
+    <h1 data-text="methodology/title">From text to map</h1>
+    <!-- Your text: content/05-methodology/overview.md -->
+    <div data-content="05-methodology/overview" data-placeholder="Your overview of the research design."></div>
+  </div>
+
+  <!-- Your methodology essay: content/05-methodology/methodology.md -->
+  <section id="methodology" class="essay" data-hide-if-empty>
+    <div data-content="05-methodology/methodology" data-placeholder="Your methodology essay."></div>
+  </section>
+
+  <!-- The corpus (moved here from the former Corpus page): chart and list of works; wording in content/00-page-text/corpus.md -->
+  <section id="corpus" class="wide-section">
+    <h2 data-text="corpus/kicker">The corpus</h2>
+    <figure class="chart"><div class="chart-box"><div id="c-comp" class="plot" role="img" aria-label="Corpus size by dynasty and genre"></div></div>
+      <figcaption data-text="corpus/chart-caption">Size of the corpus in Chinese characters, by dynasty and genre.</figcaption></figure>
+
+    <h3 data-text="corpus/works-heading">The works</h3>
+    <div class="controls">
+      <div class="control"><label for="q">Search</label><input type="search" id="q" placeholder="title, author, genre…"></div>
+      <div class="control"><label for="fd">Dynasty</label><select id="fd"></select></div>
+      <div class="control"><label for="fg">Genre</label><select id="fg"></select></div>
+    </div>
+    <p class="muted" id="corpus-count"></p>
+    <div class="table-scroll"><table class="data" id="works-table"></table></div>
+    <p class="muted" style="margin-top:.8rem" data-text="corpus/table-note">† Dynasty assignment uncertain. Select a row to see edition, source and dating notes.</p>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="vendor/plotly/plotly-basic.min.js"></script>
+<script src="data/site-data.js"></script>
+<script src="data/figures.js"></script>
+<script src="js/common.js"></script>
+<script src="data/content.js"></script>
+<script src="js/content.js"></script>
+<script src="js/corpus.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-text="sources/tab-title">Sources · Tasting Through Literary China</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600&family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("text-pending")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <p class="kicker" data-text="sources/kicker">Sources &amp; data</p>
+    <h1 data-text="sources/title">Sources, credits and downloads</h1>
+  </div>
+
+  <section id="primary">
+    <h2 data-text="sources/primary-heading">Primary texts</h2>
+    <p class="muted" data-text="sources/primary-description">The digital texts used for each work, with edition and access information from the corpus metadata.</p>
+    <div class="table-scroll"><table class="data" id="primary-table"></table></div>
+  </section>
+
+  <section id="translations">
+    <h2 data-text="sources/translations-heading">English titles and food glosses</h2>
+    <p class="muted" data-text="sources/translations-description">The 中 / EN / 中+EN switch at the top of every page chooses how Chinese titles, food terms and place names are shown. Chart tooltips always show both languages. Quotations from the texts are always shown in Chinese with their English translation.</p>
+    <h3 data-text="sources/titles-subheading">English titles</h3>
+    <p class="title-key" data-text="sources/titles-description"><span id="title-count"></span>. Throughout the site, <cite class="t-pub">titles in italics</cite> are the titles of published English translations or established English titles (source given below); <span class="t-desc">[titles in square brackets]</span> are descriptive translations made for this project with AI assistance and are not published titles. The corpus metadata keeps its own English titles; where they differ, the table shows them as “literal”.</p>
+    <div class="table-scroll"><table class="data" id="titles-table"></table></div>
+    <h3 data-text="sources/glosses-subheading">Food terms</h3>
+    <p class="title-key" data-text="sources/glosses-description"><span id="gloss-count"></span>. Each counted food term has a short English gloss for orientation, not a translation of any passage. Glosses come from <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict">CC-CEDICT</a> (first usable sense; © MDBG and contributors, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) or, where CC-CEDICT has no entry or gives a modern or unrelated sense, were written for this project with AI assistance. Hover a gloss to see its source. English food and place names in map entries come from the AI-assisted review of each passage. Glosses: <code>translations/food_glosses.csv</code> (CC BY-SA 4.0, as derived from CC-CEDICT); titles: <code>translations/english_titles.csv</code>.</p>
+  </section>
+
+  <section id="geo">
+    <h2 data-text="sources/geo-heading">Geographic data</h2>
+    <ul data-text="sources/geo-list">
+      <li>CHGIS – China Historical GIS. Temporal Gazetteer (TGAZ). Harvard University and Fudan University. Licence CC BY-NC 4.0. <a href="https://chgis.hudci.org/tgaz/">https://chgis.hudci.org/tgaz/</a>. Each mapped place links to its CHGIS record.</li>
+      <li>Wikidata, coordinate property P625, for mountains and islands that CHGIS does not cover: <span id="wd-items"></span>. Licence CC0. <a href="https://www.wikidata.org/">https://www.wikidata.org/</a>.</li>
+      <li>Default base map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m land, lakes, rivers and boundary lines (public domain), bundled with the site. Optional layers: Esri World Shaded Relief tiles and © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</li>
+    </ul>
+  </section>
+
+  <section id="software">
+    <h2 data-text="sources/software-heading">Software</h2>
+    <ul data-text="sources/software-list">
+      <li><a href="https://leafletjs.com/">Leaflet</a> 1.9.4 (BSD 2-Clause licence; see <code>vendor/leaflet/LICENSE</code>).</li>
+      <li><a href="https://plotly.com/python/">Plotly</a>: figures made with plotly.py and pandas (<code>scripts/make_plotly_figures.py</code>), drawn with plotly.js 4.1.1, basic bundle (MIT licence; see <code>vendor/plotly/LICENSE</code>).</li>
+      <li>Fonts: Times New Roman (headings) and Arial (text, tables and charts), from the reader's system; Chinese characters use the system's Chinese fonts, or Noto Sans TC and Noto Serif TC served by Google Fonts (SIL Open Font License). Paper figures: Arial with Arial Unicode MS for Chinese.</li>
+    </ul>
+  </section>
+
+  <section id="secondary" data-hide-if-empty>
+    <h2 data-text="sources/secondary-heading">Secondary sources</h2>
+    <!-- Your text: content/08-bibliography/bibliography.md -->
+    <div data-content="08-bibliography/bibliography" class="bibliography" data-placeholder="Your bibliography."></div>
+  </section>
+
+  <section id="ai" data-hide-if-empty>
+    <h2 data-text="sources/ai-heading">AI assistance</h2>
+    <!-- Your text: content/09-ai-disclosure/ai-use.md -->
+    <div data-content="09-ai-disclosure/ai-use" data-placeholder="Your statement on how AI assistance was used and checked."></div>
+  </section>
+
+  <section id="data">
+    <h2 data-text="sources/data-heading">Download the data</h2>
+    <p class="muted" data-text="sources/data-description">The files behind this website (CSV, UTF-8; GeoJSON). Food–place reviews are AI-assisted and not human-verified.</p>
+    <div class="table-scroll"><table class="data" id="dl-table"></table></div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="data/site-data.js"></script>
+<script src="js/common.js"></script>
+<script src="data/content.js"></script>
+<script src="js/content.js"></script>
+<script src="js/sources.js"></script>
+</body>
+</html>
